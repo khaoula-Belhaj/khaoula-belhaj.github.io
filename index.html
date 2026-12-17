@@ -339,6 +339,7 @@ footer.ft{background:#1A120E;border-top:3px solid #6B4A2E;color:#C9B8A2;margin-t
 .lb .p{left:12px}.lb .n{right:12px}
 @media (max-width:600px){.lb .nv{display:none}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.vlink{display:inline-block;margin-top:6px;font-size:.8rem;font-weight:600;color:var(--accent,#1F6FEB);text-decoration:underline}
 </style>
 </head>
 <body>
@@ -419,7 +420,7 @@ const R={
   ${SK.map(([g,l])=>`<div class="sec-t">${g}</div><div class="sgrid">${l.map(([k,n,d])=>`<button class="card sk"><img class="lg" src="icons/${k}.svg" alt="" loading="lazy"><b>${n}</b><p>${esc(d)}</p></button>`).join("")}</div>`).join("")}`,
  experiences:()=>`${head("Parcours","Expériences","Mon parcours professionnel, chaque expérience qui a forgé mon profil.")}<div class="tl">${EXP.map(tlItem).join("")}</div>`,
  formation:()=>`${head("Études","Formation","Ma formation académique.")}<div class="tl">${EDU.map(tlItem).join("")}</div>`,
- certifications:()=>`${head("Reconnaissances","Certifications","Les certifications obtenues en complément de ma formation.")}<div class="cgrid">${CERT.map(([k,t,s,im],i)=>`<button class="card cc" data-c="${i}"><span class="cimg"><img src="img/${im}" alt="Certificat ${t}" loading="lazy"><em>Voir le certificat ⤢</em></span><span class="ce"><span class="lgw"><img src="icons/${k}.svg" alt=""></span><span><b>${t}</b><small>${s}</small></span></span></button>`).join("")}</div>`,
+ certifications:()=>`${head("Reconnaissances","Certifications","Les certifications obtenues en complément de ma formation.")}<div class="cgrid">${CERT.map(([k,t,s,im,u],i)=>`<button class="card cc" data-c="${i}"><span class="cimg"><img src="img/${im}" alt="Certificat ${t}" loading="lazy"><em>Voir le certificat ⤢</em></span><span class="ce"><span class="lgw"><img src="icons/${k}.svg" alt=""></span><span><b>${t}</b><small>${s}</small>${u?`<a class="vlink" href="${u}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Vérifier le badge ↗</a>`:""}</span></span></button>`).join("")}</div>`,
  "a-propos":()=>`${head("Qui je suis","À propos")}
   <div class="ab"><div class="pic"><img src="img/khaoula.jpg" alt="Khaoula Belhaj"></div><div>
    <p>Je suis une future ingénieure en systèmes communicants et sécurité, formée à l'ENSA de Fès et basée à Rabat.</p>

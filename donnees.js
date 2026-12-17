@@ -145,11 +145,13 @@ const EDU=[
 ];
 
 /* ---------- CERTIFICATIONS ----------
-   Format : ["icone","Nom de la certification","Organisme · date","image dans img/"]
+   Format : ["icone","Nom de la certification","Organisme · date","image dans img/","lien de vérification (facultatif)"]
    La première de la liste s'affiche en premier. */
 const CERT=[
  ["huawei","HCIA-Datacom V1.0 : cours et examen réussis","Huawei ICT Academy · Certificate of Completion · 17 janvier 2026","cert_hcia.jpg"],
  ["fibre","Réseaux d'accès optiques FTTH : XGS-PON, 50G-PON, convergence fixe-mobile et réseaux locaux fibre","Institut Mines-Télécom · France Université Numérique (FUN-MOOC) · 16 décembre 2026","cert_ftth.jpg"],
+ ["shield","SpottedInTheWild — Endpoint Forensics (niveau difficile)","CyberDefenders · Blue Team Lab · décembre 2026","cert_cd_spotted.jpg","https://cyberdefenders.org/blueteam-ctf-challenges/achievements/khaoulabelhaj6/spottedinthewild/"],
+ ["shield","DumpMe — Endpoint Forensics (forensique mémoire)","CyberDefenders · Blue Team Lab · 2026","cert_cd_dumpme.jpg"],
  ["cisco","Network Technician Pathway (examen)","Cisco Networking Academy · École Nationale des Sciences Appliquées de Fès · 22 février 2025","cert_net.jpg"],
  ["cisco","Introduction to Cybersecurity","Cisco Networking Academy · 22 février 2025","cert_cyber.jpg"],
  ["python","Python Essentials 1","Cisco Networking Academy · 22 février 2025","cert_python.jpg"]
